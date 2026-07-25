@@ -1,0 +1,9 @@
+region,product,units,revenue,quarter
+North,Atlas Desk,18,12600,Q1
+South,Beacon Chair,31,9920,Q1
+East,Atlas Desk,24,16800,Q1
+West,Cove Lamp,45,6750,Q1
+North,Beacon Chair,28,8960,Q2
+South,Cove Lamp,52,7800,Q2
+East,Beacon Chair,35,11200,Q2
+West,Atlas Desk,21,14700,Q2
